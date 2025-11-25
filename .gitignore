@@ -7,7 +7,7 @@
 .streamlit/secrets.toml
 
 # Python
-__pycache__/
+_pycache_/
 *.py[cod]
 *$py.class
 *.so
